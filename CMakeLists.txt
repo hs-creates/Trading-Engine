@@ -59,7 +59,14 @@ target_link_libraries(order_book_tests
         trading_engine_lib
         GTest::gtest_main
 )
+# Performance benchmarks
+add_executable(order_book_benchmark
+    benchmarks/benchmark_order_book.cpp
+)
 
+target_link_libraries(order_book_benchmark
+    PRIVATE trading_engine_lib
+)
 # Automatically discover GoogleTest test cases
 include(GoogleTest)
 gtest_discover_tests(order_book_tests)

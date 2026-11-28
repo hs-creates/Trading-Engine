@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtrading_engine_lib.a CMakeFiles/trading_engine_lib.dir/src/OrderBook.cpp.o
+/usr/bin/ranlib libtrading_engine_lib.a
